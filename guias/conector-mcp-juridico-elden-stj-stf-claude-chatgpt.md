@@ -97,7 +97,7 @@ O Elden aplica minimização estrita de dados conforme a Lei Geral de Proteção
 
 Quando um processo é analisado no Claude ou no ChatGPT, os documentos anexados permanecem exclusivamente no ambiente do provedor de IA escolhido pelo usuário. O servidor do Elden recebe apenas termos de pesquisa jurisprudencial, números de referência processual, dispositivos legais ou anotações explicitamente gravadas pelo advogado na memória do plano. A documentação recomenda instruir o assistente a formular buscas em tese jurídica, sem nomes de partes ou dados pessoais sensíveis no pedido, preservando o sigilo advocatício de ponta a ponta.
 
-O controlador dos dados é Saulo Monteiro (pessoa física, conforme a Política de Privacidade), em Fortaleza/CE, que mantém políticas formais de revisão e suporte humano para dúvidas de privacidade e relatos técnicos. A conferência do inteiro teor no site do tribunal antes do protocolo continua sendo etapa obrigatória sob supervisão humana do profissional responsável pela peça.
+O controlador dos dados é Saulo Monteiro (pessoa física, conforme a Política de Privacidade), em Fortaleza/CE, que mantém políticas formais de revisão e suporte humano para dúvidas de privacidade e relatos técnicos. A conferência do inteiro teor no site do tribunal antes do protocolo continua sendo etapa obrigatória sob supervisão humana do profissional responsável pela peça. Para conhecer os manifestos abertos e os limites gratuitos, leia também [Elden no GitHub e plano grátis permanente](https://elden.com.br/blog/elden-no-github-e-plano-gratis-permanente/).
 
 ## Fontes e referências oficiais
 

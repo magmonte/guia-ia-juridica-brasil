@@ -82,6 +82,8 @@ Um roteiro simples em quatro passos reduz drasticamente o risco de surpresa na c
 3. **Verifique se há ação ou quitação prévia:** se a dívida mais antiga já foi paga, prescreveu ou está sub judice, junte o comprovante ou a certidão logo na inicial para neutralizar a Súmula 385 antes da réplica.
 4. **Ajuste o pedido ao caso real:** havendo restrição anterior incontestável, alinhe com o cliente que o foco é limpar o nome e anular a cobrança; não havendo, cobre do réu a prova rigorosa na contestação e fundamente a indenização na faixa de mercado.
 
+Veja também os outros estudos de jurisprudência em segundo grau do Elden: [Súmula 54 do STJ (juros do evento danoso)](https://elden.com.br/blog/sumula-54-stj-juros-evento-danoso-direito-advocacia/), [Súmula 309 do STJ (prisão por alimentos)](https://elden.com.br/blog/sumula-309-stj-prisao-alimentos-direito-advocacia/) e [Súmula 364 do STJ (bem de família)](https://elden.com.br/blog/sumula-364-stj-bem-de-familia-direito-advocacia/).
+
 ## Fontes verificadas
 
 - **Base empírica (Elden / DJEN):** 16.593 processos únicos de segundo grau e tribunais superiores publicados entre 01/01/2025 e 11/11/2026 (29.022 publicações brutas no DJEN; 10.840 conclusivos de mérito; 5.753 inconclusivos = 34,7%), com auditoria manual estratificada em 30 conclusivos (26 acertos, 4 erros; precisão de 86,7%).

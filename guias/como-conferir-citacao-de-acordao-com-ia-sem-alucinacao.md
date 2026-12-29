@@ -115,6 +115,8 @@ As dúvidas mais comuns de advogados sobre conferência de citação de acórdã
 
 **Quem paga a multa por precedente inexistente?** Segundo a ConJur, a multa por litigância de má-fé recai sobre a parte, e os autos costumam ser enviados à seccional da OAB do advogado.
 
+Leia também o levantamento sobre [tribunais e citações inventadas por IA](https://elden.com.br/blog/tribunais-e-citacoes-inventadas-por-ia/) e o guia sobre [ementa ou inteiro teor: o que a IA pode concluir](https://elden.com.br/blog/ementa-ou-inteiro-teor-direito-advocacia/).
+
 ## Fontes
 
 - ConJur, "Má-fé em uso de IA irrita tribunais e leva à condenação de advogados" (17/03/2026): https://conjur.com.br/2026-mar-17/ma-fe-em-uso-de-ia-irrita-tribunais-e-leva-a-condenacao-de-advogados-2

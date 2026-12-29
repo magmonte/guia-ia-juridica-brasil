@@ -199,7 +199,7 @@ Uma rotina curta evita a maior parte dos problemas:
 4. **Trate busca vazia como "não encontrado"**, não como prova de que a tese não existe. Reformule com outras palavras de ementa ou outro tribunal.
 5. **Peça tabela antes de texto.** Primeiro a lista de fontes com link, depois a redação; assim a revisão fica mais rápida.
 
-Seguindo essa rotina, o conector vira o que deve ser: uma forma rápida de chegar à fonte certa, com o advogado no controle do que vai para os autos.
+Seguindo essa rotina, o conector vira o que deve ser: uma forma rápida de chegar à fonte certa, com o advogado no controle do que vai para os autos. Para um passo a passo prático com exemplos de perguntas, veja [como pesquisar súmulas e acórdãos do STJ e STF no ChatGPT e Claude](https://elden.com.br/blog/como-pesquisar-sumulas-acordaos-stj-stf-chatgpt-claude/).
 
 ## Fontes
 

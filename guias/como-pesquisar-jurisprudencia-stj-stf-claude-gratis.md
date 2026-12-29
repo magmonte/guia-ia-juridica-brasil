@@ -133,7 +133,7 @@ As dúvidas mais comuns de advogados e estudantes sobre o Claude gratuito com o 
 
 **Encontro decisões recentes?** Sim. O acervo recebe publicações do DJEN, o que inclui decisões posteriores ao corte de treinamento do modelo.
 
-Para começar, crie a conta em [elden.com.br/criar-conta](https://elden.com.br/criar-conta?utm_source=github&utm_medium=readme&utm_campaign=guia-ia-juridica) e ligue `https://elden.com.br/mcp` no Claude.
+Para começar, crie a conta em [elden.com.br/criar-conta](https://elden.com.br/criar-conta?utm_source=github&utm_medium=readme&utm_campaign=guia-ia-juridica) e ligue `https://elden.com.br/mcp` no Claude. Se você também usa outros assistentes, confira [como pesquisar súmulas e acórdãos do STJ e STF no ChatGPT e Claude](https://elden.com.br/blog/como-pesquisar-sumulas-acordaos-stj-stf-chatgpt-claude/).
 
 ## Fontes
 
